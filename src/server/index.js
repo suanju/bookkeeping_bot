@@ -55,14 +55,14 @@ async function start() {
       if (msg.text === "/start") {
         await bot.sendMessage(
           chatId,
-          "欢迎使用 DaBai 记账机器人！\n输入 /help 查看帮助。"
+          "欢迎使用 记账机器人！\n输入 /help 查看帮助。"
         );
         return;
       }
       if (msg.text === "/help") {
         await bot.sendMessage(
           chatId,
-          `🤖 DaBai 记账机器人使用说明
+          `🤖 bookkeeping_bot 记账机器人使用说明
 
 📋 基础设置
 1️⃣ 拉机器人进群后发送：开始记账

@@ -21,7 +21,7 @@ async function fetchOkxTop10(methodKey) {
   const url = `https://www.okx.com/v3/c2c/tradingOrders/books?${params.toString()}`
   const res = await fetch(url, {
     headers: {
-      "user-agent": "Mozilla/5.0 DaBaiAccountingBot/1.0",
+      "user-agent": "Mozilla/5.0 bookkeeping_bot/1.0",
       "accept": "application/json, text/plain, */*",
     },
     timeout: 10000,

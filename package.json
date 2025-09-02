@@ -1,8 +1,8 @@
 {
-  "name": "dabai-accounting",
+  "name": "bookkeeping_bot",
   "version": "0.1.0",
   "private": true,
-  "description": "DaBai Accounting - Telegram bot with Node.js, Vite, Sequelize (MySQL)",
+  "description": "bookkeeping_bot - Telegram bot with Node.js, Vite, Sequelize (MySQL)",
   "main": "src/server/index.js",
   "scripts": {
     "dev": "concurrently -n server,web -c green,cyan \"nodemon --watch src/server --ext js --exec node src/server/index.js\" \"vite\"",

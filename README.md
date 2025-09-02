@@ -1,4 +1,4 @@
-# DaBai Accounting - 大白记账机器人
+# bookkeeping_bot
 
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0+-blue.svg)](https://www.mysql.com/)
@@ -78,7 +78,7 @@ TELEGRAM_BOT_TOKEN=your_bot_token_here
 # 数据库配置
 DB_HOST=localhost
 DB_PORT=3306
-DB_NAME=dabai_accounting
+DB_NAME=bookkeeping_bot
 DB_USER=your_db_user
 DB_PASSWORD=your_db_password
 

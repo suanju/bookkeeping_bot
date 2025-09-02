@@ -1,9 +1,9 @@
 SET NAMES utf8mb4;
-CREATE DATABASE IF NOT EXISTS dabai_accounting
+CREATE DATABASE IF NOT EXISTS bookkeeping_bot
   DEFAULT CHARACTER SET utf8mb4
   DEFAULT COLLATE utf8mb4_0900_ai_ci
-  COMMENT = 'DaBai 记账机器人数据库';
-USE dabai_accounting;
+  COMMENT = 'bookkeeping_bot 记账机器人数据库';
+USE bookkeeping_bot;
 
 -- 群表
 CREATE TABLE IF NOT EXISTS chats (

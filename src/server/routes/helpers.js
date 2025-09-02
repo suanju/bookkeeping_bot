@@ -313,11 +313,11 @@ function createHelpers(bot) {
       billUrl = billUrl + (billUrl.includes('?') ? '&' : '?') + queryString;
     }
     
-    const devUser = (process.env.DEV_TG_USERNAME || "dabai_dev").replace(
+    const devUser = (process.env.DEV_TG_USERNAME).replace(
       /^@/,
       ""
     );
-    const helpUser = (process.env.HELP_TG_USERNAME || "dabai_help").replace(
+    const helpUser = (process.env.HELP_TG_USERNAME).replace(
       /^@/,
       ""
     );

@@ -3,7 +3,7 @@ const { Sequelize } = require('sequelize')
 let sequelize
 
 function buildSequelizeFromEnv() {
-  const database = process.env.DB_NAME || 'dabai_accounting'
+  const database = process.env.DB_NAME || 'bookkeeping_bot'
   const username = process.env.DB_USER || 'root'
   const password = process.env.DB_PASS || ''
   const host = process.env.DB_HOST || '127.0.0.1'
