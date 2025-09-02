@@ -1,0 +1,32 @@
+{
+  "name": "dabai-accounting",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DaBai Accounting - Telegram bot with Node.js, Vite, Sequelize (MySQL)",
+  "main": "src/server/index.js",
+  "scripts": {
+    "dev": "concurrently -n server,web -c green,cyan \"nodemon --watch src/server --ext js --exec node src/server/index.js\" \"vite\"",
+    "dev:server": "nodemon --watch src/server --ext js --exec node src/server/index.js",
+    "dev:web": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node src/server/index.js",
+    "db:sync": "node scripts/sync-db.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.10.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "sequelize": "^6.37.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "nodemon": "^3.1.4",
+    "vite": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
